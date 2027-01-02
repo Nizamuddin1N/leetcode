@@ -422,6 +422,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1106-parsing-a-boolean-expression](https://github.com/Nizamuddin1N/leetcode/tree/master/1106-parsing-a-boolean-expression) |
 | [1202-smallest-string-with-swaps](https://github.com/Nizamuddin1N/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/Nizamuddin1N/leetcode/tree/master/1255-maximum-score-words-formed-by-letters) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Nizamuddin1N/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Nizamuddin1N/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1898-maximum-number-of-removable-characters](https://github.com/Nizamuddin1N/leetcode/tree/master/1898-maximum-number-of-removable-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Nizamuddin1N/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -659,6 +660,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/Nizamuddin1N/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/Nizamuddin1N/leetcode/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/Nizamuddin1N/leetcode/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Nizamuddin1N/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/Nizamuddin1N/leetcode/tree/master/1932-merge-bsts-to-create-single-bst) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Nizamuddin1N/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/Nizamuddin1N/leetcode/tree/master/2196-create-binary-tree-from-descriptions) |
